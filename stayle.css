@@ -1,0 +1,60 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff8c00, #ffa500, #ffb74d,#ffcc80);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: transparent;
+      width: 320px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgb(0, 0, 0);
+      text-align: center;
+    }
+    .Gambar{
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #ff9100;
+    }
+    .card h2 {
+      margin: 15px 0 5px;
+      font-size: 22px;
+      color: #000000;
+    }
+    .card p {
+      color: #000000;
+      font-size: 14px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 15px;
+      font-size: 14px;
+      border: none;
+      border-radius: 8px;
+      background: #ff00dd;
+      color: rgb(255, 255, 255);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ffae00;
+    }
+    .extra {
+      margin-top: 15px;
+      display: none;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .ICON {
+      height: 30px;
+      width: 30px;
+    }
